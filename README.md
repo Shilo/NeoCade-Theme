@@ -307,14 +307,14 @@ demonstrates each one with consumer-style content.
 v1 distribution is GitHub Releases only. The release workflow builds:
 
 - `neocade_theme-v<VERSION>.zip` containing the clean `addons/neocade_theme/`
-  folder plus `README.md`, `docs/usage.md`, `CHANGELOG.md`, `LICENSE.md`,
-  and `VERSION`.
+  folder plus `README.md`, `docs/usage.md`, `CHANGELOG.md`, `LICENSE`,
+  `THIRD_PARTY_NOTICES.md`, and `VERSION`.
 - `neocade_theme-showcase-web-v<VERSION>.zip` containing the Web showcase.
 - A GitHub Pages deployment of the latest Web showcase.
 
 ## License
 
-Theme code/content is MIT licensed via `LICENSE.md`.
+MIT. See [LICENSE](LICENSE). Bundled third-party files are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 Inter Variable Roman is licensed under SIL OFL 1.1 via
 `addons/neocade_theme/fonts/inter_ofl.txt`, which ships inside the addon zip
 because the font binary ships there too.
@@ -466,11 +466,11 @@ None.
 
 ## Used By
 
-- [Tyle Map Editor](https://github.com/Shilo/tyle-map-editor) — uses
-  NeoCade Theme as a child subtree at
+- [Tyle Map Editor](https://github.com/Shilo/tyle-map-editor) - Y not map faster?  A Godot 4.6 editor plugin that makes terrain painting on TileMapLayer nodes intuitive and fast - pick a terrain, choose a tool, and paint directly in the 2D viewport.<br>
+  Uses NeoCade Theme as a child subtree at
   `addons/tyle_map_editor/neocade_theme`.
-- [PentaTile](https://github.com/Shilo/PentaTile) — receives NeoCade
-  Theme recursively through Tyle Map Editor at
+- [PentaTile](https://github.com/Shilo/PentaTile) - Just paint your tiles. Intuitive Godot autotiling addon that takes the pain out of tilesets, with no manual terrain setup needed. Supports 5-archetype Penta and popular layouts. Paint with Godot's normal tools and PentaTile fills in the corners, edges, and transitions for you.<br>
+  Receives NeoCade Theme recursively through Tyle Map Editor at
   `addons/penta_tile/tyle_map_editor/neocade_theme`.
 - [VirtuMap](https://github.com/Shilo/VirtuMap) — receives NeoCade Theme
   recursively through PentaTile and Tyle Map Editor at

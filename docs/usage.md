@@ -183,7 +183,7 @@ by downloading `neocade_theme-v<VERSION>.zip` and copying its
 
 - **CHANGELOG:** [CHANGELOG.md](../CHANGELOG.md)
 - **Font license:** [addons/neocade_theme/fonts/inter_ofl.txt](../addons/neocade_theme/fonts/inter_ofl.txt)
-- **Code license:** [LICENSE.md](../LICENSE.md)
+- **Code license:** [LICENSE](../LICENSE)
 - **Version:** [VERSION](../VERSION)
 - **Internal design tokens:** `.planning/DESIGN_TOKENS.md`
 - **Internal mobile design spec:** `.planning/MOBILE-DESIGN-SPEC.md`

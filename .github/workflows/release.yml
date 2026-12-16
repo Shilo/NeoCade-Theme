@@ -166,7 +166,8 @@ jobs:
             README.md \
             docs/usage.md \
             CHANGELOG.md \
-            LICENSE.md \
+            LICENSE \
+            THIRD_PARTY_NOTICES.md \
             VERSION
           unzip -l "neocade_theme-v${NEW_VERSION}.zip" | head -30
 
