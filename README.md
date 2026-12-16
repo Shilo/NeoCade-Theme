@@ -1,7 +1,8 @@
 # NeoCade Theme
 
-NeoCade is a drop-in Godot 4.6 UI Theme addon for polished, accessible,
-flat-MD3 / MD3 Expressive Control styling. It ships as one concrete
+**Give your Godot UI an arcade glow-up.** A drop-in Godot 4.6 theme addon that gives your game’s controls a polished, accessible look in five built-in styles.
+
+NeoCade uses flat MD3 / MD3 Expressive styling. It ships as one concrete
 `NeoCadeTheme` class plus one canonical theme resource with five built-in
 styles: Pulse, Slate, Bubble, Daybreak, and Burst.
 
